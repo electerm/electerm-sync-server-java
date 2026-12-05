@@ -147,6 +147,7 @@ API 端点是 `http://127.0.0.1:7837/api/sync`。
 
 <p>
   <a href="https://electerm.org">主页 / 下载</a> ·
+  <a href="https://docs.electerm.org">文档</a> ·
   <a href="https://theme.electerm.org">主题</a> ·
   <a href="https://github.com/electerm/electerm-web-docker">Docker</a> ·
   <a href="https://demo.electerm.org">在线演示</a> ·
